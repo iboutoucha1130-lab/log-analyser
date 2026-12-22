@@ -1,0 +1,7 @@
+timestamp|ip|method|url|status|size|user_agent
+2026-12-03T08:00:00Z|192.0.2.10|GET|/accueil|200|12400|Mozilla/5.0 (Windows NT 10.0) Chrome/131.0
+2026-12-03T08:05:12Z|192.0.2.11|GET|/formations|200|18900|Mozilla/5.0 (Macintosh; Intel Mac OS X) Safari/17.5
+2026-12-03T08:12:40Z|192.0.2.12|POST|/api/inscription|201|840|Mozilla/5.0 (Windows NT 10.0) Firefox/132.0
+2026-12-03T09:00:05Z|192.0.2.15|GET|/document-manquant|404|1120|Mozilla/5.0 (compatible; Googlebot/2.1)
+2026-12-03T09:30:22Z|192.0.2.10|GET|/accueil|200|12400|Mozilla/5.0 (Windows NT 10.0) Chrome/131.0
+2026-12-03T10:15:00Z|192.0.2.19|GET|/api/rapports|500|650|curl/8.5.0

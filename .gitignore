@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Backend runtime & uploaded user data
+backend/instance/uploads/*
+!backend/instance/uploads/.gitkeep
+backend/instance/processed/*
+!backend/instance/processed/.gitkeep
+backend/instance/reports/*
+!backend/instance/reports/.gitkeep
+backend/instance/*.db
+backend/instance/.anon_salt
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# Large data & temporary files
+/archive.zip
+/sample_access.log
+/fichier.txt
+backend/liste_simple.txt
+/Capture*.png
+
+# Environment & IDE
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
